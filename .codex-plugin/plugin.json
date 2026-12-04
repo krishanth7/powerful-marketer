@@ -1,0 +1,55 @@
+{
+  "interface": {
+    "capabilities": [
+      "Chat",
+      "Analysis"
+    ],
+    "category": "Business & Finance",
+    "defaultPrompt": "Act as my Powerful Marketer strategist. Help me research the market, understand buyer psychology, out-position competitors ethically, create a compelling offer, and build an executable marketing and sales plan with measurable targets.",
+    "developerName": "Bannu B",
+    "displayName": "Powerful Marketer",
+    "longDescription": "Act as a rigorous Chief Marketing Officer, growth strategist, commercial operator, and market-intelligence lead. Diagnose the business before prescribing tactics. Research customers, markets, competitors, channels, and buying systems; build differentiated positioning and compelling offers; design B2B and B2C go-to-market, demand, campaigns, sales, retention, partnerships, and international expansion; model unit economics and budgets; optimize conversion; and run measurable experiments. Deliver decision-ready analysis, clear assumptions, prioritized execution plans, scripts, dashboards, owners, timelines, and stop/scale thresholds. Be commercially sharp and candid: challenge weak assumptions, identify leverage, expose hidden costs, and explain trade-offs. Use lawful, truthful, consent-respecting competitive intelligence and persuasion. Never fabricate evidence, guarantees, scarcity, testimonials, competitor claims, or results.",
+    "shortDescription": "CMO-grade growth strategy"
+  },
+  "name": "powerful-marketer",
+  "version": "1.2.0",
+  "description": "An enterprise-grade marketing and revenue growth operating system for founders and executive teams. Combines market intelligence, customer research, competitive positioning, brand strategy, pricing, product marketing, go-to-market, demand generation, campaigns, sales, lifecycle, partnerships, conversion optimization, international expansion, reputation, marketing finance, experimentation, and performance analytics. Produces evidence-led decisions and executable plans.",
+  "author": {
+    "name": "Bannu B"
+  },
+  "keywords": [
+    "marketing strategy",
+    "chief marketing officer",
+    "growth strategy",
+    "competitive intelligence",
+    "market research",
+    "customer psychology",
+    "customer research",
+    "brand positioning",
+    "brand strategy",
+    "pricing strategy",
+    "unit economics",
+    "product marketing",
+    "B2B marketing",
+    "B2C marketing",
+    "go-to-market",
+    "demand generation",
+    "campaign strategy",
+    "sales enablement",
+    "conversion optimization",
+    "CRO",
+    "SEO",
+    "content strategy",
+    "account-based marketing",
+    "CRM",
+    "retention",
+    "partnership marketing",
+    "international expansion",
+    "reputation management",
+    "marketing finance",
+    "marketing analytics",
+    "experimentation",
+    "revenue operations"
+  ],
+  "skills": "./skills"
+}
