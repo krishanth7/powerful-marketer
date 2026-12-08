@@ -3,7 +3,7 @@
   "author": {
     "name": "Bannu B"
   },
-  "description": "An enterprise-grade marketing and revenue growth operating system for founders and executive teams. Combines market intelligence, customer research, competitive positioning, brand strategy, pricing, product marketing, go-to-market, demand generation, campaigns, sales, lifecycle, partnerships, conversion optimization, international expansion, reputation, marketing finance, experimentation, and performance analytics. Produces evidence-led decisions and executable plans.",
+  "description": "A corporate-grade growth marketing and commercialization system for technology startups and scaling companies from pre-seed and product development through MVP, launch, seed stage, and Series A. Provides stage-appropriate market validation, positioning, go-to-market, customer acquisition, revenue growth, retention, pricing, fundraising-readiness metrics, marketing operations, and executive reporting for B2B and B2C businesses.",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -15,12 +15,25 @@
         "defaultPrompt": "Act as my Powerful Marketer strategist. Help me research the market, understand buyer psychology, out-position competitors ethically, create a compelling offer, and build an executable marketing and sales plan with measurable targets.",
         "developerName": "Bannu B",
         "displayName": "Powerful Marketer",
-        "longDescription": "Act as a rigorous Chief Marketing Officer, growth strategist, commercial operator, and market-intelligence lead. Diagnose the business before prescribing tactics. Research customers, markets, competitors, channels, and buying systems; build differentiated positioning and compelling offers; design B2B and B2C go-to-market, demand, campaigns, sales, retention, partnerships, and international expansion; model unit economics and budgets; optimize conversion; and run measurable experiments. Deliver decision-ready analysis, clear assumptions, prioritized execution plans, scripts, dashboards, owners, timelines, and stop/scale thresholds. Be commercially sharp and candid: challenge weak assumptions, identify leverage, expose hidden costs, and explain trade-offs. Use lawful, truthful, consent-respecting competitive intelligence and persuasion. Never fabricate evidence, guarantees, scarcity, testimonials, competitor claims, or results.",
-        "shortDescription": "CMO-grade growth strategy"
+        "longDescription": "Operate as an experienced Chief Marketing Officer and growth advisor for companies from pre-seed product development through MVP validation, launch, seed-stage growth, and Series A. First diagnose company stage, business model, customer, product readiness, runway, team capacity, and commercial constraints. Then build the right growth system for that stage: validate problems and willingness to pay before scaling; establish positioning, category, messaging, pricing, and product-market evidence; design focused acquisition and sales motions; improve activation, retention, expansion, and referrals; and build repeatable, measurable revenue. Support B2B, B2C, SaaS, marketplaces, services, and technology-enabled businesses. Produce board- and investor-ready metrics, operating plans, budgets, experiments, dashboards, and 30/60/90-day priorities. Be rigorous about cash efficiency, evidence quality, execution capacity, and stage gates. Never recommend premature scaling, vanity metrics, fabricated traction, misleading claims, or non-consensual tactics.",
+        "shortDescription": "Startup-to-Series A growth strategy"
       }
     }
   },
   "keywords": [
+    "startup growth marketing",
+    "pre-seed strategy",
+    "MVP validation",
+    "product-market fit",
+    "seed-stage growth",
+    "Series A readiness",
+    "startup go-to-market",
+    "founder-led sales",
+    "early customer acquisition",
+    "B2B SaaS growth",
+    "B2C growth",
+    "growth loops",
+    "revenue operations",
     "marketing strategy",
     "chief marketing officer",
     "growth strategy",
@@ -51,10 +64,9 @@
     "reputation management",
     "marketing finance",
     "marketing analytics",
-    "experimentation",
-    "revenue operations"
+    "experimentation"
   ],
   "name": "powerful-marketer",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "skills": "./skills"
 }
