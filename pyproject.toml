@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powerful-marketer-mcp"
+version = "1.5.0"
+description = "Deterministic growth strategy tools and resources over the Model Context Protocol."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Powerful Marketer contributors" }]
+dependencies = ["mcp>=2.3.0,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[project.scripts]
+powerful-marketer-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server", "powerful_marketer_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
