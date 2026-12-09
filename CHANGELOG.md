@@ -1,14 +1,15 @@
 # Changelog
 
-## 1.5.0
+## 1.6.0
 
-- Added a deterministic MCP server using the official Python MCP SDK v2 (`mcp>=2.3.0,<3`).
-- Added seven MCP tools for stage diagnosis, unit economics, funnel analysis, ICP scoring, experiment scoring, experiment briefs, and 30/60/90-day planning.
-- Added three read-only MCP resources for stage mandates, metric definitions, and evidence/ethics safeguards.
-- Added three reusable MCP prompts for growth diagnosis, experiment design, and board growth updates.
-- Added `pyproject.toml`, transport configuration, unit tests, Claude Code plugin manifest, MCP auto-connect configuration, reviewer agent, deployment-readiness command, and integration skill with `references/api-guide.md` and a local health-check helper.
-- Documented stdio and Streamable HTTP setup, environment variables, host-specific configuration boundaries, and the optional MCP Apps UI path.
-- Kept the core server side-effect-free: no CRM writes, campaign sends, customer contact, external APIs, or data persistence.
+- Returned Powerful Marketer to a skills-focused plugin distribution; removed the experimental server integration and related host-integration scaffolding.
+- Removed the Python runtime, dependency manifest, integration skill and API reference, local helper, tests, and host launch configuration.
+- Updated README and both plugin manifests to describe the 23 retained marketing and growth skills without requiring an external endpoint or custom domain.
+- Preserved the existing marketing skills, plugin identity, business category, capabilities, and default prompt.
+
+## 1.5.0 (withdrawn from the current package)
+
+- Added an experimental deterministic server package and associated host-integration files. These components are not included in 1.6.0.
 
 ## 1.4.0
 
