@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "powerful-marketer",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "A corporate growth strategy and execution system for technology companies, developer-focused products, and scaling businesses from pre-seed through Series A. Supports market validation, product-led growth, developer marketing, positioning, go-to-market, demand generation, revenue operations, CRM architecture, growth analytics, customer lifecycle, pricing, unit economics, and executive reporting across B2B and B2C models",
   "author": {
     "name": "Bannu B"
@@ -72,13 +72,7 @@
     "international expansion",
     "reputation management",
     "executive reporting",
-    "marketing finance",
-    "Model Context Protocol",
-    "MCP server",
-    "MCP tools",
-    "Claude Code plugin",
-    "AI host integration",
-    "marketing analytics server"
+    "marketing finance"
   ],
   "skills": "./skills"
 }
